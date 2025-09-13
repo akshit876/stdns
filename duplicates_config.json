@@ -1,0 +1,43 @@
+{
+    "query": {
+        "class_sec": "NUR."
+    },
+    "dedupe": [
+        "student_id",
+        "admission_number",
+        "bank_a_c_no."
+    ],
+    "columns": [
+        {
+            "path": "student_id",
+            "label": "STUDENT ID"
+        },
+        {
+            "path": "student_name",
+            "label": "NAME"
+        },
+        {
+            "path": "class_sec",
+            "label": "CLASS"
+        },
+        {
+            "path": "admission_number",
+            "label": "ADM NO"
+        },
+        {
+            "path": "bank_a_c_no.",
+            "label": "BANK A/C NO"
+        },
+        {
+            "path": "mobile_no",
+            "label": "MOBILE"
+        },
+        {
+            "path": "_id",
+            "label": "_id"
+        }
+    ],
+    "sheetGroups": "Duplicate Keys",
+    "sheetRows": "All Duplicate Rows",
+    "filename": "nursery_duplicates.xlsx"
+}

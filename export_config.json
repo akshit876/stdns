@@ -1,0 +1,26 @@
+{
+    "query": {
+        "class_sec": "NUR."
+    },
+    "columns": [
+        {
+            "path": "student_id",
+            "label": "STUDENT ID"
+        },
+        {
+            "path": "student_name",
+            "label": "STUDENT NAME"
+        },
+        {
+            "path": "class_sec",
+            "label": "CLASS"
+        },
+        {
+            "path": "bank_a_c_no.",
+            "label": "Bank A/C No"
+        }
+    ],
+    "sheet": "Nursery",
+    "filename": "nursery_export.xlsx",
+    "limit": 0
+}
